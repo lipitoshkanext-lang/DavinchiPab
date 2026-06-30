@@ -351,6 +351,110 @@ body.menu-open {
   color: #fff;
 }
 
+.contact-panel {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.contact-title {
+  max-width: 12ch;
+  font-size: clamp(2.6rem, 5vw, 4.9rem);
+  line-height: 0.94;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+
+.contact-intro {
+  margin-top: 1.15rem;
+  max-width: 34rem;
+  font-size: 0.98rem;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.68);
+}
+
+.contact-hero-card {
+  margin-top: 1.75rem;
+  border-radius: 1.6rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background:
+    radial-gradient(circle at top left, rgba(242, 139, 50, 0.14), transparent 34%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.03)),
+    rgba(12, 12, 16, 0.86);
+  padding: 1.4rem 1.5rem 1.5rem;
+}
+
+.contact-hero-card span {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: rgba(255, 179, 71, 0.92);
+}
+
+.contact-hero-card strong {
+  display: block;
+  margin-top: 0.85rem;
+  font-size: clamp(1.35rem, 2vw, 1.9rem);
+  line-height: 1.35;
+  color: #fff;
+}
+
+.contact-row strong,
+.contact-row a {
+  overflow-wrap: anywhere;
+}
+
+.contact-map-shell {
+  display: flex;
+  flex-direction: column;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.03)),
+    rgba(8, 8, 11, 0.88);
+}
+
+.contact-map-meta {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.contact-map-meta article {
+  min-height: 11rem;
+  padding: 1.6rem;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.02)),
+    rgba(7, 7, 10, 0.92);
+}
+
+.contact-map-meta span {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.42);
+}
+
+.contact-map-meta strong {
+  display: block;
+  margin-top: 0.9rem;
+  font-size: 1.28rem;
+  line-height: 1.25;
+  color: #fff;
+}
+
+.contact-map-meta p {
+  margin-top: 0.9rem;
+  max-width: 26rem;
+  font-size: 0.95rem;
+  line-height: 1.75;
+  color: rgba(255, 255, 255, 0.62);
+}
+
 .cta-banner {
   display: flex;
   align-items: center;
@@ -471,6 +575,10 @@ body.menu-open {
     flex-direction: column;
     align-items: flex-start;
   }
+
+  .contact-map-meta {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (max-width: 767px) {
@@ -501,6 +609,30 @@ body.menu-open {
   .gallery-overlay strong,
   .review-card p {
     font-size: 1.4rem;
+  }
+
+  .contact-title {
+    max-width: none;
+    font-size: clamp(2.4rem, 12vw, 3.7rem);
+  }
+
+  .contact-intro {
+    font-size: 0.92rem;
+    line-height: 1.7;
+  }
+
+  .contact-hero-card {
+    margin-top: 1.35rem;
+    padding: 1.15rem 1.2rem 1.25rem;
+  }
+
+  .contact-hero-card strong {
+    font-size: 1.2rem;
+  }
+
+  .contact-map-meta article {
+    min-height: auto;
+    padding: 1.25rem;
   }
 
   .cocktail-pill {
