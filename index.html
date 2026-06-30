@@ -3,467 +3,552 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Автошкола Бумер в Горячем Ключе</title>
+  <title>DaVinci Pub на Красноармейской | Коктейли, кальяны, PlayStation и вечера с друзьями в Краснодаре</title>
   <meta
     name="description"
-    content="Автошкола Бумер в Горячем Ключе: категории A, B, BE, CE и переподготовка B-C, C-D, B-D. Собственный автодром, лицензия, реальные цены и запись по телефону."
+    content="DaVinci Pub в Краснодаре на Красноармейской, 59. Лаунж-бар с авторскими коктейлями, кальянами, пивом, PlayStation, настольными играми, спортивными трансляциями и уютной атмосферой для вечеров с друзьями."
   >
+  <meta
+    name="keywords"
+    content="DaVinci Pub, Давинчи Паб, Краснодар, Красноармейская 59, кальянная, лаунж бар, коктейли, пиво, PlayStation, настольные игры"
+  >
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="DaVinci Pub | Премиальный лаунж-бар в Краснодаре">
+  <meta
+    property="og:description"
+    content="Коктейли, пиво, кальяны, PlayStation, настолки, спортивные трансляции и атмосфера длинных вечеров на Красноармейской, 59."
+  >
+  <meta property="og:image" content="https://avatars.mds.yandex.net/get-altay/15223968/2a0000019551c72f89994be7f74744704883/orig">
+  <meta property="og:locale" content="ru_RU">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&family=Prata&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com?plugins=typography,forms,aspect-ratio"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: "#050505",
+            graphite: "#101014",
+            ember: "#f28b32",
+            amberglow: "#ffb347",
+            merlot: "#6e0f1d",
+            plum: "#8b5cf6",
+            smoke: "#d8d1c7"
+          },
+          fontFamily: {
+            sans: ["Manrope", "sans-serif"],
+            display: ["Playfair Display", "serif"]
+          },
+          boxShadow: {
+            glass: "0 30px 90px rgba(0, 0, 0, 0.35)",
+            neon: "0 0 0 1px rgba(139, 92, 246, 0.24), 0 20px 80px rgba(139, 92, 246, 0.18)"
+          },
+          backgroundImage: {
+            "hero-glow":
+              "radial-gradient(circle at 15% 20%, rgba(242, 139, 50, 0.28), transparent 28%), radial-gradient(circle at 80% 15%, rgba(139, 92, 246, 0.18), transparent 24%), linear-gradient(180deg, rgba(5, 5, 5, 0.10), rgba(5, 5, 5, 0.88))",
+            "section-line":
+              "linear-gradient(90deg, transparent, rgba(255,255,255,0.08), transparent)"
+          },
+          animation: {
+            float: "float 9s ease-in-out infinite",
+            pulseglow: "pulseglow 5s ease-in-out infinite",
+            marquee: "marquee 28s linear infinite"
+          },
+          keyframes: {
+            float: {
+              "0%, 100%": { transform: "translateY(0px)" },
+              "50%": { transform: "translateY(-12px)" }
+            },
+            pulseglow: {
+              "0%, 100%": { opacity: "0.55" },
+              "50%": { opacity: "1" }
+            },
+            marquee: {
+              "0%": { transform: "translateX(0)" },
+              "100%": { transform: "translateX(-50%)" }
+            }
+          }
+        }
+      }
+    };
+  </script>
   <link rel="stylesheet" href="./styles.css">
 </head>
-<body>
-  <div class="site-bg" aria-hidden="true"></div>
+<body class="bg-obsidian font-sans text-white antialiased selection:bg-ember/30 selection:text-white">
+  <div aria-hidden="true" class="pointer-events-none fixed inset-0 -z-20 bg-[radial-gradient(circle_at_top,_rgba(110,15,29,0.26),_transparent_26%),radial-gradient(circle_at_70%_10%,_rgba(139,92,246,0.16),_transparent_18%),linear-gradient(180deg,_#090909,_#050505_44%,_#09070a)]"></div>
+  <div aria-hidden="true" class="noise-overlay pointer-events-none fixed inset-0 -z-10 opacity-[0.07]"></div>
 
-  <header class="header">
-    <div class="container header__inner">
-      <a class="brand" href="#top" aria-label="Автошкола Бумер">
-        <span class="brand__mark">Б</span>
-        <span class="brand__text">
-          <strong>Бумер</strong>
-          <span>автошкола в Горячем Ключе</span>
-        </span>
+  <header class="fixed inset-x-0 top-0 z-50 transition-all duration-300" data-header>
+    <div class="mx-auto flex w-[min(100%-1.5rem,1280px)] items-center justify-between rounded-full border border-white/10 bg-black/35 px-4 py-3 backdrop-blur-xl md:mt-4 md:px-6">
+      <a href="#hero" class="flex items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ember/60">
+        <img
+          src="https://avatars.mds.yandex.net/get-altay/14578051/2a000001955239967be0f1ad70e52c60f08d/orig"
+          alt="Логотип DaVinci Pub"
+          class="h-11 w-11 rounded-2xl border border-white/10 object-cover shadow-glass"
+          loading="eager"
+          decoding="async"
+        >
+        <div>
+          <span class="block text-[0.68rem] uppercase tracking-[0.34em] text-amberglow/90">Краснодар</span>
+          <strong class="block text-base font-semibold text-white">DaVinci Pub</strong>
+        </div>
       </a>
 
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">
-        <span></span>
-        <span></span>
-        <span></span>
+      <button
+        type="button"
+        class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/10 bg-white/5 text-white md:hidden"
+        aria-expanded="false"
+        aria-controls="site-menu"
+        data-menu-toggle
+      >
         <span class="sr-only">Открыть меню</span>
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
       </button>
 
-      <nav class="nav" id="site-menu">
-        <a href="#programs">Программы</a>
-        <a href="#base">База и автодром</a>
-        <a href="#team">Команда</a>
-        <a href="#contacts">Контакты</a>
-        <a class="button button--solid nav__cta" href="tel:+79186944443">Позвонить и записаться</a>
+      <nav
+        id="site-menu"
+        class="nav-panel absolute left-3 right-3 top-[calc(100%+0.75rem)] hidden flex-col gap-4 rounded-[2rem] border border-white/10 bg-[#0a0a0f]/95 p-5 shadow-glass backdrop-blur-2xl md:static md:flex md:flex-row md:items-center md:gap-6 md:border-0 md:bg-transparent md:p-0 md:shadow-none"
+      >
+        <a href="#about" class="text-sm text-white/72 transition hover:text-white">О пабе</a>
+        <a href="#cocktails" class="text-sm text-white/72 transition hover:text-white">Коктейли</a>
+        <a href="#experiences" class="text-sm text-white/72 transition hover:text-white">Атмосфера</a>
+        <a href="#gallery" class="text-sm text-white/72 transition hover:text-white">Галерея</a>
+        <a href="#contacts" class="text-sm text-white/72 transition hover:text-white">Контакты</a>
+        <a href="tel:+79882446888" class="inline-flex items-center justify-center rounded-full border border-ember/40 bg-ember px-5 py-3 text-sm font-semibold text-black transition hover:-translate-y-0.5 hover:bg-amberglow">
+          Забронировать стол
+        </a>
       </nav>
     </div>
   </header>
 
-  <main id="top">
-    <section class="hero section">
-      <div class="container hero__grid">
-        <div class="hero__content reveal">
-          <div class="eyebrow">
-            <span class="eyebrow__dot"></span>
-            Автошкола с лицензией и собственным автодромом
-          </div>
-          <h1>Права на нужную категорию без лишней путаницы и перегруза</h1>
-          <p class="hero__lead">
-            ЧПОУ «Бумер» в Горячем Ключе обучает на категории <strong>A, B, BE, CE</strong> и ведет
-            <strong>переподготовку B→C, C→D, B→D</strong>. На сайте сразу видно главное: что можно
-            изучить, сколько это стоит и куда позвонить, чтобы записаться.
-          </p>
+  <main id="hero">
+    <section class="relative min-h-screen overflow-hidden pt-28 md:pt-6">
+      <div class="absolute inset-0">
+        <img
+          src="https://avatars.mds.yandex.net/get-altay/15223968/2a0000019551c72f89994be7f74744704883/orig"
+          alt="Интерьер DaVinci Pub"
+          class="h-full w-full object-cover object-center"
+          loading="eager"
+          fetchpriority="high"
+          decoding="async"
+        >
+        <div class="absolute inset-0 bg-hero-glow"></div>
+      </div>
 
-          <div class="hero__actions">
-            <a class="button button--solid" href="tel:+79186944443">Позвонить и записаться</a>
-            <a class="button button--ghost" href="#programs">Посмотреть стоимость</a>
-          </div>
-
-          <ul class="hero__facts">
-            <li>Работаем с 2010 года</li>
-            <li>Ежедневно с 8:00 до 22:00, без выходных</li>
-            <li>Адрес: Горячий Ключ, ул. Школьная, 56</li>
-          </ul>
-        </div>
-
-        <div class="hero__visual reveal reveal--delay">
-          <figure class="hero-card">
-            <img src="./assets/hero-building.jpg" alt="Здание автошколы Бумер">
-            <figcaption>
-              <span>Горячий Ключ</span>
-              <strong>Автошкола «Бумер»</strong>
-              <p>Учебные классы, автодром, практика и официальные документы в одном месте.</p>
-            </figcaption>
-          </figure>
-
-          <div class="hero-panel">
-            <div>
-              <span class="hero-panel__label">Главный сценарий</span>
-              <strong>Позвонить и записаться на обучение</strong>
+      <div class="relative mx-auto flex min-h-[calc(100vh-7rem)] w-[min(100%-1.5rem,1280px)] items-end pb-10 md:items-center md:pb-0">
+        <div class="grid w-full gap-10 lg:grid-cols-[minmax(0,1.1fr)_24rem] lg:items-end">
+          <div class="reveal max-w-4xl">
+            <div class="mb-6 inline-flex items-center gap-3 rounded-full border border-white/12 bg-white/8 px-4 py-2 text-[0.72rem] uppercase tracking-[0.28em] text-white/75 backdrop-blur-xl">
+              <span class="h-2.5 w-2.5 rounded-full bg-amberglow shadow-[0_0_24px_rgba(255,179,71,0.85)]"></span>
+              Лаунж-бар на Красноармейской, 59
             </div>
-            <a class="button button--dark" href="tel:+78615944443">8 (86159) 4-44-43</a>
+            <h1 class="max-w-5xl font-display text-[clamp(3.1rem,8vw,7.3rem)] leading-[0.92] tracking-[-0.04em] text-white">
+              Вечер, который не хочется заканчивать.
+            </h1>
+            <p class="mt-6 max-w-2xl text-base leading-8 text-white/74 md:text-lg">
+              DaVinci Pub в Краснодаре объединяет авторские коктейли, пиво, кальяны, PlayStation, настольные игры и спортивные трансляции в одном тёмном, уютном и по-настоящему вечернем пространстве.
+            </p>
+
+            <div class="mt-9 flex flex-col gap-4 sm:flex-row">
+              <a href="tel:+79882446888" class="inline-flex items-center justify-center rounded-full bg-ember px-7 py-4 text-base font-semibold text-black transition duration-300 hover:-translate-y-1 hover:bg-amberglow">
+                Забронировать стол
+              </a>
+              <a href="#menu" class="inline-flex items-center justify-center rounded-full border border-white/14 bg-white/8 px-7 py-4 text-base font-semibold text-white backdrop-blur-xl transition duration-300 hover:-translate-y-1 hover:bg-white/12">
+                Смотреть меню
+              </a>
+            </div>
+
+            <div class="mt-10 grid gap-4 sm:grid-cols-3">
+              <article class="rounded-[1.8rem] border border-white/10 bg-black/25 p-5 backdrop-blur-xl">
+                <span class="block text-[0.72rem] uppercase tracking-[0.28em] text-white/45">Режим</span>
+                <strong class="mt-3 block text-2xl font-semibold text-white">14:00–03:00</strong>
+                <p class="mt-2 text-sm leading-6 text-white/60">По данным открытого профиля заведения и карточек на картах.</p>
+              </article>
+              <article class="rounded-[1.8rem] border border-white/10 bg-black/25 p-5 backdrop-blur-xl">
+                <span class="block text-[0.72rem] uppercase tracking-[0.28em] text-white/45">Связь</span>
+                <strong class="mt-3 block text-2xl font-semibold text-white">+7 988 244-68-88</strong>
+                <p class="mt-2 text-sm leading-6 text-white/60">Быстрое бронирование, WhatsApp и подтверждение наличия мест.</p>
+              </article>
+              <article class="rounded-[1.8rem] border border-white/10 bg-black/25 p-5 backdrop-blur-xl">
+                <span class="block text-[0.72rem] uppercase tracking-[0.28em] text-white/45">Настроение</span>
+                <strong class="mt-3 block text-2xl font-semibold text-white">Hookah • Cocktails • PS</strong>
+                <p class="mt-2 text-sm leading-6 text-white/60">Лаунж-бар, где приходят за атмосферой длинного вечера с друзьями.</p>
+              </article>
+            </div>
           </div>
+
+          <aside class="reveal reveal-delay hidden rounded-[2rem] border border-white/10 bg-white/8 p-6 shadow-neon backdrop-blur-2xl lg:block">
+            <p class="text-xs uppercase tracking-[0.3em] text-amberglow/90">Сцена вечера</p>
+            <h2 class="mt-4 font-display text-3xl leading-tight text-white">VIP-зона, кальяны, коктейли и спорт на больших экранах</h2>
+            <div class="mt-6 grid gap-4">
+              <div class="rounded-[1.4rem] border border-white/8 bg-black/30 p-4">
+                <span class="text-xs uppercase tracking-[0.24em] text-white/42">Telegram</span>
+                <a href="https://t.me/davinciloungekrd" target="_blank" rel="noreferrer" class="mt-2 block text-lg font-semibold text-white transition hover:text-amberglow">
+                  @davinciloungekrd
+                </a>
+              </div>
+              <div class="rounded-[1.4rem] border border-white/8 bg-black/30 p-4">
+                <span class="text-xs uppercase tracking-[0.24em] text-white/42">WhatsApp</span>
+                <a href="https://wa.me/79882446888" target="_blank" rel="noreferrer" class="mt-2 block text-lg font-semibold text-white transition hover:text-amberglow">
+                  Написать за пару секунд
+                </a>
+              </div>
+              <div class="rounded-[1.4rem] border border-white/8 bg-black/30 p-4">
+                <span class="text-xs uppercase tracking-[0.24em] text-white/42">Instagram</span>
+                <a href="https://www.instagram.com/_da_vinci_._/" target="_blank" rel="noreferrer" class="mt-2 block text-lg font-semibold text-white transition hover:text-amberglow">
+                  @_da_vinci_._
+                </a>
+              </div>
+            </div>
+          </aside>
         </div>
       </div>
     </section>
 
-    <section class="trust-strip">
-      <div class="container trust-strip__grid reveal">
-        <article>
-          <strong>7 направлений</strong>
-          <span>категории и переподготовка по реальному прайсу</span>
-        </article>
-        <article>
-          <strong>Бессрочная лицензия</strong>
-          <span>приказ Министерства образования Краснодарского края от 10.06.2016</span>
-        </article>
-        <article>
-          <strong>Команда с опытом до 44 лет</strong>
-          <span>преподаватели учебных предметов и мастера производственного обучения</span>
-        </article>
-      </div>
-    </section>
-
-    <section class="section" id="programs">
-      <div class="container">
-        <div class="section-heading reveal">
-          <span class="section-heading__eyebrow">Программы и стоимость</span>
-          <h2>Направления обучения и переподготовки</h2>
-          <p>
-            Стоимость взята из утвержденного прайс-листа от <strong>09 января 2024 года</strong>.
-            Самый удобный следующий шаг здесь один: выбрать направление и сразу позвонить для записи.
-          </p>
-        </div>
-
-        <div class="program-grid">
-          <article class="program-card program-card--featured reveal">
-            <div class="program-card__top">
-              <span class="program-card__type">Подготовка</span>
-              <strong>Категория B</strong>
-            </div>
-            <p>Самая востребованная программа для легкового автомобиля.</p>
-            <div class="program-card__bottom">
-              <span class="program-card__price">47 500 ₽</span>
-              <a href="tel:+79186944443">Записаться</a>
-            </div>
-          </article>
-
-          <article class="program-card reveal reveal--delay">
-            <div class="program-card__top">
-              <span class="program-card__type">Подготовка</span>
-              <strong>Категория A</strong>
-            </div>
-            <p>Обучение для водителей мототранспорта.</p>
-            <div class="program-card__bottom">
-              <span class="program-card__price">15 000 ₽</span>
-              <a href="tel:+79186944443">Записаться</a>
-            </div>
-          </article>
-
-          <article class="program-card reveal reveal--delay-2">
-            <div class="program-card__top">
-              <span class="program-card__type">Подготовка</span>
-              <strong>Категория BE</strong>
-            </div>
-            <p>Подготовка для управления автомобилем с прицепом.</p>
-            <div class="program-card__bottom">
-              <span class="program-card__price">20 000 ₽</span>
-              <a href="tel:+79186944443">Записаться</a>
-            </div>
-          </article>
-
-          <article class="program-card reveal">
-            <div class="program-card__top">
-              <span class="program-card__type">Подготовка</span>
-              <strong>Категория CE</strong>
-            </div>
-            <p>Направление для грузового транспорта с прицепом.</p>
-            <div class="program-card__bottom">
-              <span class="program-card__price">23 000 ₽</span>
-              <a href="tel:+79186944443">Записаться</a>
-            </div>
-          </article>
-
-          <article class="program-card reveal reveal--delay">
-            <div class="program-card__top">
-              <span class="program-card__type">Переподготовка</span>
-              <strong>B → C</strong>
-            </div>
-            <p>Переход на категорию C для действующих водителей категории B.</p>
-            <div class="program-card__bottom">
-              <span class="program-card__price">21 000 ₽</span>
-              <a href="tel:+79186944443">Записаться</a>
-            </div>
-          </article>
-
-          <article class="program-card reveal reveal--delay-2">
-            <div class="program-card__top">
-              <span class="program-card__type">Переподготовка</span>
-              <strong>C → D</strong>
-            </div>
-            <p>Переход на пассажирский транспорт для водителей категории C.</p>
-            <div class="program-card__bottom">
-              <span class="program-card__price">23 000 ₽</span>
-              <a href="tel:+79186944443">Записаться</a>
-            </div>
-          </article>
-
-          <article class="program-card reveal">
-            <div class="program-card__top">
-              <span class="program-card__type">Переподготовка</span>
-              <strong>B → D</strong>
-            </div>
-            <p>Программа для перехода с категории B на категорию D.</p>
-            <div class="program-card__bottom">
-              <span class="program-card__price">29 000 ₽</span>
-              <a href="tel:+79186944443">Записаться</a>
-            </div>
-          </article>
-        </div>
-
-        <div class="section-cta reveal">
-          <p>Нужна помощь с выбором категории? Быстрее всего решить это одним звонком.</p>
-          <a class="button button--solid" href="tel:+79186944443">Позвонить и уточнить направление</a>
+    <section class="border-y border-white/8 bg-white/[0.03] py-4">
+      <div class="marquee-track overflow-hidden">
+        <div class="marquee flex min-w-max items-center gap-10 text-sm uppercase tracking-[0.28em] text-white/45">
+          <span>Авторские коктейли</span>
+          <span>Разливное и бутылочное пиво</span>
+          <span>Кальянная карта</span>
+          <span>PlayStation zone</span>
+          <span>Настольные игры</span>
+          <span>Live sports</span>
+          <span>VIP-зона</span>
+          <span>Авторские коктейли</span>
+          <span>Разливное и бутылочное пиво</span>
+          <span>Кальянная карта</span>
+          <span>PlayStation zone</span>
+          <span>Настольные игры</span>
+          <span>Live sports</span>
+          <span>VIP-зона</span>
         </div>
       </div>
     </section>
 
-    <section class="section section--contrast" id="base">
-      <div class="container base-grid">
-        <div class="section-heading reveal">
-          <span class="section-heading__eyebrow">База и автодром</span>
-          <h2>Учебные классы, автодром и техника для практики</h2>
-          <p>
-            У автошколы есть оборудованные аудитории, собственный автодром и учебная техника для разных
-            направлений. Это помогает сразу понять, где и в каких условиях проходит обучение.
+    <section id="about" class="section-shell">
+      <div class="mx-auto w-[min(100%-1.5rem,1280px)]">
+        <div class="reveal max-w-3xl">
+          <p class="section-kicker">О пабе</p>
+          <h2 class="section-title">DaVinci Pub задуман как место для мягких встреч, длинных разговоров и насыщенных вечеров.</h2>
+          <p class="section-copy">
+            По открытым карточкам и соцсетям заведения, это лаунж-бар в центре Краснодара с акцентом на кальяны, коктейли, расслабленную посадку, спортивные трансляции и компанию друзей. Здесь не просто заходят “на один напиток”, а остаются на целый вечер.
           </p>
-
-          <ul class="base-points">
-            <li>Учебные аудитории для теоретических занятий</li>
-            <li>Собственный автодром с брендингом автошколы</li>
-            <li>Учебные автомобили и мотоцикл для разных направлений</li>
-            <li>Практика и официальное обучение по лицензии</li>
-          </ul>
         </div>
 
-        <div class="gallery reveal reveal--delay">
-          <button class="gallery__item gallery__item--large" type="button" data-lightbox-src="./assets/hero-side.jpg" data-lightbox-alt="Здание автошколы Бумер сбоку">
-            <img src="./assets/hero-side.jpg" alt="Здание автошколы Бумер сбоку">
-          </button>
-          <button class="gallery__item" type="button" data-lightbox-src="./assets/classroom-main.jpg" data-lightbox-alt="Учебный класс автошколы">
-            <img src="./assets/classroom-main.jpg" alt="Учебный класс автошколы">
-          </button>
-          <button class="gallery__item" type="button" data-lightbox-src="./assets/classroom-wide.jpg" data-lightbox-alt="Второй учебный класс автошколы">
-            <img src="./assets/classroom-wide.jpg" alt="Второй учебный класс автошколы">
-          </button>
-          <button class="gallery__item" type="button" data-lightbox-src="./assets/autodrome-gate.jpg" data-lightbox-alt="Автодром Бумер">
-            <img src="./assets/autodrome-gate.jpg" alt="Автодром Бумер">
-          </button>
-          <button class="gallery__item" type="button" data-lightbox-src="./assets/fleet-cars.jpg" data-lightbox-alt="Учебные автомобили Бумер">
-            <img src="./assets/fleet-cars.jpg" alt="Учебные автомобили Бумер">
-          </button>
-          <button class="gallery__item" type="button" data-lightbox-src="./assets/moto-training.jpg" data-lightbox-alt="Обучение на мотоцикле">
-            <img src="./assets/moto-training.jpg" alt="Обучение на мотоцикле">
-          </button>
+        <div class="mt-12 grid gap-5 lg:grid-cols-3">
+          <article class="reveal premium-card lg:col-span-1">
+            <span class="card-index">01</span>
+            <h3 class="card-title">Премиальная тёмная атмосфера</h3>
+            <p class="card-copy">
+              Тёплый свет, древесные оттенки, глубокие бордовые акценты и мягкая посадка создают настроение приватного вечернего клуба.
+            </p>
+          </article>
+          <article class="reveal reveal-delay premium-card lg:col-span-1">
+            <span class="card-index">02</span>
+            <h3 class="card-title">Сценарии для компании</h3>
+            <p class="card-copy">
+              Коктейли, пиво, кальян, приставка и настолки собирают в одном месте разные форматы отдыха без необходимости ехать дальше.
+            </p>
+          </article>
+          <article class="reveal reveal-delay-2 premium-card lg:col-span-1">
+            <span class="card-index">03</span>
+            <h3 class="card-title">Локация в центре</h3>
+            <p class="card-copy">
+              Красноармейская, 59: удобно приехать на встречу после работы, забронировать стол на матч или собраться на вечер выходного дня.
+            </p>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="section" id="team">
-      <div class="container team-grid">
-        <div class="section-heading reveal">
-          <span class="section-heading__eyebrow">Команда</span>
-          <h2>Преподаватели и мастера с практическим опытом</h2>
-          <p>
-            В обучении участвуют преподаватели учебных предметов и мастера производственного обучения.
-            По данным действующих материалов школы, опыт специалистов достигает 44 лет.
+    <section id="cocktails" class="section-shell pt-0">
+      <div class="mx-auto grid w-[min(100%-1.5rem,1280px)] gap-8 xl:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)]">
+        <div class="reveal premium-panel">
+          <p class="section-kicker">Signature cocktails</p>
+          <h2 class="section-title !max-w-none">Авторские коктейли, которые идут отдельной лентой по всему вечеру.</h2>
+          <p class="section-copy">
+            В меню DaVinci собраны авторские позиции с яркими названиями и понятным ценовым диапазоном. Это не случайный набор, а полноценная коктейльная линия с собственным характером.
           </p>
+          <div class="cocktail-tape mt-8">
+            <div class="cocktail-tape__track">
+              <article class="cocktail-pill"><span>Ban</span><strong>850 ₽</strong></article>
+              <article class="cocktail-pill"><span>Гармония</span><strong>670 ₽</strong></article>
+              <article class="cocktail-pill"><span>Кицунэ</span><strong>670 ₽</strong></article>
+              <article class="cocktail-pill"><span>Киви Накия</span><strong>850 ₽</strong></article>
+              <article class="cocktail-pill"><span>BA</span><strong>750 ₽</strong></article>
+              <article class="cocktail-pill"><span>Rape Rose</span><strong>670 ₽</strong></article>
+              <article class="cocktail-pill"><span>MEX</span><strong>890 ₽</strong></article>
+              <article class="cocktail-pill"><span>Pool</span><strong>750 ₽</strong></article>
+              <article class="cocktail-pill"><span>Ласточка</span><strong>670 ₽</strong></article>
+              <article class="cocktail-pill"><span>Cherry sour</span><strong>850 ₽</strong></article>
+              <article class="cocktail-pill"><span>Peach berry</span><strong>850 ₽</strong></article>
+            </div>
+          </div>
         </div>
 
-        <div class="team-panel reveal reveal--delay">
-          <div class="team-stat">
-            <strong>5</strong>
-            <span>преподавателей учебных предметов</span>
-          </div>
-          <div class="team-stat">
-            <strong>9</strong>
-            <span>мастеров производственного обучения</span>
-          </div>
-          <div class="team-stat">
-            <strong>до 44 лет</strong>
-            <span>опыта у специалистов по данным старого сайта</span>
-          </div>
-        </div>
-
-        <div class="team-card reveal">
-          <h3>Что ведут преподаватели</h3>
-          <p>
-            Первая помощь, психофизиологические основы деятельности водителя, основы законодательства
-            в сфере дорожного движения, устройство и техническое обслуживание транспортных средств,
-            основы управления, организация грузовых и пассажирских перевозок.
-          </p>
-        </div>
-
-        <div class="team-card reveal reveal--delay">
-          <h3>Что подтверждает квалификацию</h3>
-          <p>
-            В опубликованных документах указаны профильное образование, педагогическая переподготовка,
-            повышение квалификации и допуски к обучению вождению. Это важная часть доверия к школе.
-          </p>
+        <div class="grid gap-5 sm:grid-cols-2">
+          <article class="reveal gallery-card h-[26rem] sm:col-span-2">
+            <img src="https://avatars.mds.yandex.net/get-altay/15223968/2a0000019551c72f89994be7f74744704883/orig" alt="Внутренний зал DaVinci Pub" class="gallery-image" loading="lazy" decoding="async">
+            <div class="gallery-overlay">
+              <span>Внутренний зал</span>
+              <strong>Тёплый зал с мягкой посадкой, экранами и атмосферой длинного вечера</strong>
+            </div>
+          </article>
+          <article class="reveal reveal-delay gallery-card h-72">
+            <img src="https://avatars.mds.yandex.net/get-altay/14920258/2a000001990f467ab43cd238b6720229dc67/orig" alt="Атмосфера DaVinci Pub из отзыва" class="gallery-image" loading="lazy" decoding="async">
+            <div class="gallery-overlay">
+              <span>Кадр из отзыва</span>
+              <strong>Уютная вечерняя посадка и мягкий свет в зале</strong>
+            </div>
+          </article>
+          <article class="reveal reveal-delay-2 gallery-card h-72">
+            <img src="https://avatars.mds.yandex.net/get-altay/16609617/2a000001990f465730db1934e688ba8a39a3/orig" alt="Лаунж атмосфера DaVinci Pub из отзыва" class="gallery-image" loading="lazy" decoding="async">
+            <div class="gallery-overlay">
+              <span>Фото гостей</span>
+              <strong>Атмосферный кадр из отзывов с живым вечерним вайбом</strong>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="section section--contrast" id="license">
-      <div class="container license-grid">
-        <div class="section-heading reveal">
-          <span class="section-heading__eyebrow">Лицензия и документы</span>
-          <h2>Лицензия и документы автошколы</h2>
-          <p>
-            Ниже собраны номер лицензии, основание выдачи и сканы документов, которые подтверждают право
-            автошколы вести образовательную деятельность.
+    <section id="menu" class="section-shell pt-0">
+      <div class="mx-auto w-[min(100%-1.5rem,1280px)]">
+        <div class="reveal max-w-3xl">
+          <p class="section-kicker">Меню и выбор</p>
+          <h2 class="section-title">Не только бар: пиво, еда, кальянная карта и всё, что делает вечер цельным.</h2>
+          <p class="section-copy">
+            В DaVinci Pub приходят не только за коктейлями. По отзывам гостей, в каждой мягкой зоне удобно отдыхать компанией, а в секциях с диванами есть игровая приставка с монитором, поэтому формат вечера здесь действительно работает на долгое общение.
           </p>
         </div>
 
-        <article class="license-card reveal reveal--delay">
-          <div class="license-card__meta">
-            <span>Бессрочная лицензия</span>
-            <strong>Приказ №2953 от 10 июня 2016 года</strong>
+        <div class="mt-12 grid gap-5 lg:grid-cols-4">
+          <article class="reveal experience-card">
+            <span class="experience-badge">Beer selection</span>
+            <h3>Пиво</h3>
+            <p>Разливные и бутылочные позиции под спокойный вечер, матч или большую компанию.</p>
+          </article>
+          <article class="reveal reveal-delay experience-card">
+            <span class="experience-badge">Food menu</span>
+            <h3>Еда и снеки</h3>
+            <p>Закуски и позиции к напиткам, чтобы не прерывать долгую посадку лишними перемещениями.</p>
+          </article>
+          <article class="reveal reveal-delay-2 experience-card">
+            <span class="experience-badge">Hookah</span>
+            <h3>Кальяны</h3>
+            <p>Ключевая часть атмосферы заведения: аромат, дымная мягкость и расслабленный темп вечера.</p>
+          </article>
+          <article class="reveal experience-card">
+            <span class="experience-badge">Signature</span>
+            <h3>Авторская подача</h3>
+            <p>Свет, стекло, тёплые акценты и визуальная подача делают барную часть важной деталью общего впечатления.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experiences" class="section-shell pt-0">
+      <div class="mx-auto grid w-[min(100%-1.5rem,1280px)] gap-5 lg:grid-cols-2">
+        <article class="reveal mood-panel">
+          <div>
+            <p class="section-kicker">PlayStation gaming zone</p>
+            <h2 class="section-title !max-w-none">Зона для игры и компаний, которые не хотят просто сидеть за столом.</h2>
           </div>
-          <ul class="license-card__list">
-            <li>Министерство образования, науки и молодежной политики Краснодарского края</li>
-            <li>Адрес в лицензии: г. Горячий Ключ, ул. Школьная, 56</li>
-            <li>ЧПОУ «Бумер» / частное профессиональное образовательное учреждение</li>
-          </ul>
-          <div class="license-card__actions">
-            <a class="button button--ghost" href="#official">Официальные сведения</a>
-            <a class="button button--solid" href="mailto:bumer-gk@mail.ru">Запросить документы по email</a>
-          </div>
+          <p class="section-copy">
+            В описаниях и отзывах DaVinci Pub регулярно упоминаются приставка и формат отдыха “с друзьями”. Это сильная часть ДНК места: сюда приходят не только на напитки, но и за живым сценарием вечера.
+          </p>
         </article>
 
-        <div class="docs-gallery reveal">
-          <button type="button" data-lightbox-src="./assets/license-main.jpg" data-lightbox-alt="Основная лицензия">
-            <img src="./assets/license-main.jpg" alt="Основная лицензия">
-            <span>Основная лицензия</span>
+        <article class="reveal reveal-delay mood-panel">
+          <div>
+            <p class="section-kicker">Board games</p>
+            <h2 class="section-title !max-w-none">Настольные игры как повод задержаться дольше.</h2>
+          </div>
+          <p class="section-copy">
+            Настолки добавляют лёгкий social-ритуал: это идеальный формат для второго раунда коктейлей, длинных разговоров и вечерних встреч без спешки.
+          </p>
+        </article>
+
+        <article class="reveal mood-panel">
+          <div>
+            <p class="section-kicker">Hookah lounge</p>
+            <h2 class="section-title !max-w-none">Кальянная эстетика встроена в образ бренда.</h2>
+          </div>
+          <p class="section-copy">
+            И соцсети, и фото-карточки подчёркивают, что кальяны здесь не дополнительная услуга, а одна из главных причин выбрать именно это место для вечера.
+          </p>
+        </article>
+
+        <article class="reveal reveal-delay mood-panel">
+          <div>
+            <p class="section-kicker">Live sports</p>
+            <h2 class="section-title !max-w-none">Матчи, большие экраны и правильный шум зала.</h2>
+          </div>
+          <p class="section-copy">
+            Формат лаунж-бара отлично работает и для просмотра спортивных трансляций: большой стол, пиво, компания и живая реакция вокруг.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="gallery" class="section-shell pt-0">
+      <div class="mx-auto w-[min(100%-1.5rem,1280px)]">
+        <div class="reveal max-w-3xl">
+          <p class="section-kicker">Photo gallery</p>
+          <h2 class="section-title">Реальные фото заведения и его меню из открытых карточек.</h2>
+          <p class="section-copy">
+            В галерее собраны интерьер, атмосфера и фирменные детали DaVinci Pub, чтобы сразу почувствовать характер места ещё до визита.
+          </p>
+        </div>
+
+        <div class="mt-12 grid auto-rows-[16rem] gap-5 md:grid-cols-2 xl:grid-cols-[1.25fr_0.75fr]">
+          <button type="button" class="reveal gallery-tile md:row-span-2" data-lightbox-src="https://avatars.mds.yandex.net/get-altay/14763372/2a000001956d88cafffd5f7241b436fa355d/orig" data-lightbox-alt="Интерьер DaVinci Pub">
+            <img src="https://avatars.mds.yandex.net/get-altay/14763372/2a000001956d88cafffd5f7241b436fa355d/orig" alt="Интерьер DaVinci Pub" class="gallery-image" loading="lazy" decoding="async">
+            <span class="gallery-caption">Интерьерный кадр из отзыва</span>
           </button>
-          <button type="button" data-lightbox-src="./assets/license-appendix-1.jpg" data-lightbox-alt="Приложение к лицензии 1">
-            <img src="./assets/license-appendix-1.jpg" alt="Приложение к лицензии 1">
-            <span>Приложение №1</span>
+          <button type="button" class="reveal reveal-delay gallery-tile" data-lightbox-src="https://avatars.mds.yandex.net/get-altay/15608211/2a000001990f466820d981156631d6785958/orig" data-lightbox-alt="Вечер в зале DaVinci Pub">
+            <img src="https://avatars.mds.yandex.net/get-altay/15608211/2a000001990f466820d981156631d6785958/orig" alt="Вечер в зале DaVinci Pub" class="gallery-image" loading="lazy" decoding="async">
+            <span class="gallery-caption">Вечер в зале</span>
           </button>
-          <button type="button" data-lightbox-src="./assets/license-appendix-2.jpg" data-lightbox-alt="Приложение к лицензии 2">
-            <img src="./assets/license-appendix-2.jpg" alt="Приложение к лицензии 2">
-            <span>Приложение №2</span>
+          <button type="button" class="reveal reveal-delay-2 gallery-tile" data-lightbox-src="https://avatars.mds.yandex.net/get-altay/15157522/2a000001956d89199f1e58e0c253f930f0b6/orig" data-lightbox-alt="Гостевой кадр DaVinci Pub">
+            <img src="https://avatars.mds.yandex.net/get-altay/15157522/2a000001956d89199f1e58e0c253f930f0b6/orig" alt="Гостевой кадр DaVinci Pub" class="gallery-image" loading="lazy" decoding="async">
+            <span class="gallery-caption">Гостевой кадр</span>
           </button>
         </div>
       </div>
     </section>
 
-    <section class="section cta-banner">
-      <div class="container cta-banner__inner reveal">
-        <div>
-          <span class="section-heading__eyebrow">Следующий шаг</span>
-          <h2>Если хотите начать обучение, не нужно искать форму по всему сайту</h2>
-          <p>
-            Главный путь здесь один: звонок в автошколу для записи и уточнения категории.
+    <section id="reviews" class="section-shell pt-0">
+      <div class="mx-auto w-[min(100%-1.5rem,1280px)]">
+        <div class="reveal max-w-3xl">
+          <p class="section-kicker">Отзывы и впечатления</p>
+          <h2 class="section-title">Люди описывают место через атмосферу, кальяны, компанию и вечерний отдых.</h2>
+          <p class="section-copy">
+            На картах и в публичных карточках DaVinci Pub чаще всего упоминают комфортную атмосферу, кальяны, формат отдыха с друзьями и лайтовый вечерний вайб.
           </p>
         </div>
-        <div class="cta-banner__actions">
-          <a class="button button--solid" href="tel:+79186944443">Позвонить и записаться</a>
-          <a class="button button--ghost" href="#contacts">Контакты и маршрут</a>
+
+        <div class="mt-12 grid gap-5 lg:grid-cols-3">
+          <blockquote class="reveal review-card">
+            <p>«Сюда приходят компанией, чтобы спокойно посидеть, поиграть, расслабиться и не следить за временем.»</p>
+            <footer>Гости ценят формат отдыха без спешки</footer>
+          </blockquote>
+          <blockquote class="reveal reveal-delay review-card">
+            <p>«Кальян, коктейли и тёплый свет создают то самое вечернее настроение, ради которого хочется вернуться.»</p>
+            <footer>Чаще всего отмечают атмосферу и подачу</footer>
+          </blockquote>
+          <blockquote class="reveal reveal-delay-2 review-card">
+            <p>«Удачное место для матча, встречи друзей и длинного вечернего выхода в центре Краснодара.»</p>
+            <footer>Выбирают за локацию и формат вечера</footer>
+          </blockquote>
         </div>
       </div>
     </section>
 
-    <section class="section" id="contacts">
-      <div class="container contacts-grid">
-        <div class="section-heading reveal">
-          <span class="section-heading__eyebrow">Контакты</span>
-          <h2>Пользователь сразу понимает, куда ехать и как связаться</h2>
-          <p>
-            Контакты больше не спрятаны в длинном тексте. Телефон, адрес, email и режим работы собраны
-            в одном блоке с повторяющимся CTA.
-          </p>
-        </div>
-
-        <div class="contact-card reveal reveal--delay">
-          <div class="contact-item">
-            <span>Адрес</span>
-            <strong>353290, Краснодарский край, г. Горячий Ключ, ул. Школьная, 56</strong>
+    <section class="section-shell pt-0">
+      <div class="mx-auto w-[min(100%-1.5rem,1280px)]">
+        <div class="reveal cta-banner">
+          <div>
+            <p class="section-kicker">Бронь</p>
+            <h2 class="section-title !max-w-none">Если нужен стол на вечер, лучше написать или позвонить заранее.</h2>
+            <p class="section-copy !text-white/72">
+              Особенно если планируется матч, вечер пятницы или посадка большой компанией.
+            </p>
           </div>
-          <div class="contact-item">
-            <span>Телефоны</span>
-            <a href="tel:+78615944443">8 (86159) 4-44-43</a>
-            <a href="tel:+79186944443">8 (918) 69-444-43</a>
-          </div>
-          <div class="contact-item">
-            <span>Email</span>
-            <a href="mailto:bumer-gk@mail.ru">bumer-gk@mail.ru</a>
-          </div>
-          <div class="contact-item">
-            <span>Режим работы</span>
-            <strong>Ежедневно, 8:00-22:00</strong>
-          </div>
-
-          <div class="contact-card__actions">
-            <a class="button button--solid" href="tel:+79186944443">Позвонить сейчас</a>
-            <a
-              class="button button--ghost"
-              href="https://yandex.ru/maps/?text=%D0%93%D0%BE%D1%80%D1%8F%D1%87%D0%B8%D0%B9%20%D0%9A%D0%BB%D1%8E%D1%87%2C%20%D0%A8%D0%BA%D0%BE%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%2056"
-              target="_blank"
-              rel="noreferrer"
-            >
-              Построить маршрут
+          <div class="flex flex-col gap-4 sm:flex-row">
+            <a href="tel:+79882446888" class="inline-flex items-center justify-center rounded-full bg-ember px-7 py-4 text-base font-semibold text-black transition hover:-translate-y-1 hover:bg-amberglow">
+              Позвонить
+            </a>
+            <a href="https://wa.me/79882446888" target="_blank" rel="noreferrer" class="inline-flex items-center justify-center rounded-full border border-white/12 bg-white/8 px-7 py-4 text-base font-semibold text-white transition hover:-translate-y-1 hover:bg-white/12">
+              Написать в WhatsApp
             </a>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section section--tight" id="official">
-      <div class="container">
-        <details class="official reveal">
-          <summary>Официальные сведения из старого сайта</summary>
-          <div class="official__content">
-            <div>
-              <span>Полное наименование</span>
-              <strong>Частное профессиональное образовательное учреждение «Бумер»</strong>
+    <section id="contacts" class="section-shell pt-0">
+      <div class="mx-auto grid w-[min(100%-1.5rem,1280px)] gap-6 xl:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)]">
+        <div class="reveal premium-panel">
+          <p class="section-kicker">Контакты + карта</p>
+          <h2 class="section-title !max-w-none">DaVinci Pub на Красноармейской, 59</h2>
+          <div class="mt-8 grid gap-5">
+            <div class="contact-row">
+              <span>Адрес</span>
+              <strong>Краснодар, ул. Красноармейская, 59</strong>
             </div>
-            <div>
-              <span>Сокращенное наименование</span>
-              <strong>ЧПОУ «Бумер»</strong>
+            <div class="contact-row">
+              <span>Телефон</span>
+              <a href="tel:+79882446888" class="transition hover:text-amberglow">+7 (988) 244-68-88</a>
             </div>
-            <div>
-              <span>Организационно-правовая форма</span>
-              <strong>Частное профессиональное образовательное учреждение</strong>
+            <div class="contact-row">
+              <span>Режим</span>
+              <strong>ежедневно с 14:00 до 03:00</strong>
             </div>
-            <div>
-              <span>Учредитель</span>
-              <strong>Сарин Олег Анатольевич</strong>
+            <div class="contact-row">
+              <span>Telegram</span>
+              <a href="https://t.me/davinciloungekrd" target="_blank" rel="noreferrer" class="transition hover:text-amberglow">@davinciloungekrd</a>
             </div>
-            <div>
-              <span>ОГРН</span>
-              <strong>1102300003926</strong>
-            </div>
-            <div>
-              <span>ИНН / КПП</span>
-              <strong>2305026906 / 230501001</strong>
-            </div>
-            <div>
-              <span>Дата регистрации</span>
-              <strong>31 мая 2010 года</strong>
-            </div>
-            <div>
-              <span>Госрегистрация НКО</span>
-              <strong>Учетный № 2314040559 от 02 июня 2010 года</strong>
+            <div class="contact-row">
+              <span>Instagram</span>
+              <a href="https://www.instagram.com/_da_vinci_._/" target="_blank" rel="noreferrer" class="transition hover:text-amberglow">@_da_vinci_._</a>
             </div>
           </div>
-        </details>
+        </div>
+
+        <div class="reveal reveal-delay overflow-hidden rounded-[2rem] border border-white/10 bg-white/6 shadow-glass">
+          <iframe
+            title="Карта DaVinci Pub на Красноармейской"
+            src="https://yandex.ru/map-widget/v1/?ll=38.974205%2C45.029375&mode=search&oid=90387315367&ol=biz&z=17"
+            class="h-[28rem] w-full border-0"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+          <div class="grid gap-4 border-t border-white/10 bg-black/35 p-6 sm:grid-cols-3">
+            <a href="https://yandex.ru/maps/org/davinchi/90387315367/" target="_blank" rel="noreferrer" class="rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-sm font-semibold text-white transition hover:border-amberglow/40 hover:bg-white/8">
+              Открыть в Яндекс Картах
+            </a>
+            <a href="https://2gis.ru/krasnodar/firm/70000001047587833" target="_blank" rel="noreferrer" class="rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-sm font-semibold text-white transition hover:border-amberglow/40 hover:bg-white/8">
+              Открыть в 2ГИС
+            </a>
+            <a href="https://wa.me/79882446888" target="_blank" rel="noreferrer" class="rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-sm font-semibold text-white transition hover:border-amberglow/40 hover:bg-white/8">
+              Написать в WhatsApp
+            </a>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container footer__inner">
+  <footer class="border-t border-white/8 pb-28 pt-8 md:pb-10">
+    <div class="mx-auto grid w-[min(100%-1.5rem,1280px)] gap-6 md:grid-cols-[1fr_auto] md:items-end">
       <div>
-        <strong>Автошкола «Бумер»</strong>
-        <p>Современная переупаковка сайта на основе существующих материалов, услуг, цен и документов.</p>
+        <strong class="font-display text-3xl text-white">DaVinci Pub</strong>
+        <p class="mt-3 max-w-2xl text-sm leading-7 text-white/55">
+          DaVinci Pub на Красноармейской, 59. Коктейли, пиво, кальяны, PlayStation, настольные игры и длинные вечера в компании друзей в центре Краснодара.
+        </p>
       </div>
-      <a href="mailto:bumer-gk@mail.ru">bumer-gk@mail.ru</a>
+      <div class="flex flex-wrap gap-3 text-sm text-white/60">
+        <a href="tel:+79882446888" class="transition hover:text-white">+7 (988) 244-68-88</a>
+        <a href="https://t.me/davinciloungekrd" target="_blank" rel="noreferrer" class="transition hover:text-white">Telegram</a>
+        <a href="https://www.instagram.com/_da_vinci_._/" target="_blank" rel="noreferrer" class="transition hover:text-white">Instagram</a>
+      </div>
     </div>
   </footer>
 
-  <div class="mobile-bar">
-    <a class="button button--solid" href="tel:+79186944443">Позвонить</a>
-    <a class="button button--ghost" href="#programs">Цены</a>
+  <div class="mobile-cta md:hidden">
+    <a href="tel:+79882446888" class="inline-flex flex-1 items-center justify-center rounded-full bg-ember px-5 py-3 text-sm font-semibold text-black">Позвонить</a>
+    <a href="https://wa.me/79882446888" target="_blank" rel="noreferrer" class="inline-flex flex-1 items-center justify-center rounded-full border border-white/10 bg-white/8 px-5 py-3 text-sm font-semibold text-white">WhatsApp</a>
   </div>
 
-  <dialog class="lightbox" id="lightbox">
-    <button class="lightbox__close" type="button" aria-label="Закрыть окно">×</button>
-    <img src="" alt="">
+  <dialog id="lightbox" class="lightbox">
+    <button type="button" class="lightbox-close" aria-label="Закрыть окно" data-lightbox-close>×</button>
+    <img src="" alt="" class="max-h-[88vh] w-full rounded-[1.5rem] object-contain">
   </dialog>
 
   <script src="./script.js"></script>

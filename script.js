@@ -1,60 +1,89 @@
-const menuToggle = document.querySelector(".menu-toggle");
-const nav = document.querySelector(".nav");
+const body = document.body;
+const header = document.querySelector("[data-header]");
+const menuToggle = document.querySelector("[data-menu-toggle]");
+const menu = document.querySelector("#site-menu");
+const revealItems = document.querySelectorAll(".reveal");
 const lightbox = document.querySelector("#lightbox");
 const lightboxImage = lightbox?.querySelector("img");
-const lightboxClose = lightbox?.querySelector(".lightbox__close");
+const lightboxClose = document.querySelector("[data-lightbox-close]");
+const lightboxTriggers = document.querySelectorAll("[data-lightbox-src]");
 
-if (menuToggle && nav) {
-  const closeMenu = () => {
-    nav.classList.remove("is-open");
-    menuToggle.setAttribute("aria-expanded", "false");
-    document.body.classList.remove("menu-open");
-  };
+const closeMenu = () => {
+  if (!menu || !menuToggle) {
+    return;
+  }
 
+  menu.classList.add("hidden");
+  menuToggle.setAttribute("aria-expanded", "false");
+  body.classList.remove("menu-open");
+};
+
+if (menuToggle && menu) {
   menuToggle.addEventListener("click", () => {
-    const isOpen = nav.classList.toggle("is-open");
-    menuToggle.setAttribute("aria-expanded", String(isOpen));
-    document.body.classList.toggle("menu-open", isOpen);
+    const willOpen = menu.classList.contains("hidden");
+
+    menu.classList.toggle("hidden", !willOpen);
+    menuToggle.setAttribute("aria-expanded", String(willOpen));
+    body.classList.toggle("menu-open", willOpen);
   });
 
-  nav.querySelectorAll("a").forEach((link) => {
-    link.addEventListener("click", closeMenu);
+  menu.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      if (window.innerWidth < 768) {
+        closeMenu();
+      }
+    });
   });
 
   window.addEventListener("resize", () => {
-    if (window.innerWidth > 820) {
-      closeMenu();
+    if (window.innerWidth >= 768) {
+      menu.classList.remove("hidden");
+      body.classList.remove("menu-open");
+      menuToggle.setAttribute("aria-expanded", "false");
+      return;
     }
+
+    menu.classList.add("hidden");
   });
+
+  if (window.innerWidth < 768) {
+    menu.classList.add("hidden");
+  }
 }
 
-const revealElements = document.querySelectorAll(".reveal");
 const revealObserver = new IntersectionObserver(
   (entries) => {
     entries.forEach((entry) => {
       if (entry.isIntersecting) {
-        entry.target.classList.add("is-visible");
+        entry.target.classList.add("visible");
         revealObserver.unobserve(entry.target);
       }
     });
   },
-  { threshold: 0.18 }
+  { threshold: 0.15 }
 );
 
-revealElements.forEach((element) => revealObserver.observe(element));
+revealItems.forEach((item) => revealObserver.observe(item));
 
-const lightboxTriggers = document.querySelectorAll("[data-lightbox-src]");
+const syncHeader = () => {
+  if (!header) {
+    return;
+  }
+
+  header.classList.toggle("is-scrolled", window.scrollY > 24);
+};
+
+syncHeader();
+window.addEventListener("scroll", syncHeader, { passive: true });
 
 const closeLightbox = () => {
-  if (!lightbox?.open) {
+  if (!lightbox?.open || !lightboxImage) {
     return;
   }
 
   lightbox.close();
-  if (lightboxImage) {
-    lightboxImage.removeAttribute("src");
-    lightboxImage.removeAttribute("alt");
-  }
+  lightboxImage.src = "";
+  lightboxImage.alt = "";
 };
 
 lightboxTriggers.forEach((trigger) => {
@@ -72,12 +101,12 @@ lightboxTriggers.forEach((trigger) => {
 lightboxClose?.addEventListener("click", closeLightbox);
 
 lightbox?.addEventListener("click", (event) => {
-  const rect = lightbox.getBoundingClientRect();
+  const dialogDimensions = lightbox.getBoundingClientRect();
   const clickedOutside =
-    event.clientY < rect.top ||
-    event.clientY > rect.bottom ||
-    event.clientX < rect.left ||
-    event.clientX > rect.right;
+    event.clientX < dialogDimensions.left ||
+    event.clientX > dialogDimensions.right ||
+    event.clientY < dialogDimensions.top ||
+    event.clientY > dialogDimensions.bottom;
 
   if (clickedOutside) {
     closeLightbox();
